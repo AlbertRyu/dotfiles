@@ -8,7 +8,7 @@ return {
 		-- Harper-ls as daily English language LSP, ltex_plus is reserved for more serious
 		-- documents. So automatic enable is excluded.
 		automatic_enable = {
-			exclude = { "ltex_plus" },
+			exclude = { "ltex_plus", "beancount" },
 		},
 	},
 	dependencies = {
