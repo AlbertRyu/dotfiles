@@ -11,12 +11,13 @@ return {
 			-- I have kept a personal obsidian vault for years.
 			fish = { "fish_indent" },
 			cpp = { "clang_format" },
+			typst = { "typstyle" },
 		},
 		format_on_save = function(bufnr)
 			if vim.g.disable_autoformat or vim.b[bufnr].disable_autoformat then
 				return
 			end
-			return { timeout_ms = 500, lsp_format = "fallback" }
+			return { timeout_ms = 3000, lsp_format = "fallback" }
 		end,
 	},
 	-- config = function(_, opts)
