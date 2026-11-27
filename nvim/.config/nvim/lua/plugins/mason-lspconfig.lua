@@ -33,7 +33,6 @@ return {
 			settings = {
 				["harper-ls"] = {
 					userDictPath = vim.fn.expand("~/.config/nvim/spell/harper.txt"),
-					isolateEnglish = true,
 					dialect = "American",
 				},
 			},
