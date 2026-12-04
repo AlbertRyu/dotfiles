@@ -5,6 +5,7 @@ direnv hook fish | source
 if status is-interactive
     eval (/opt/homebrew/bin/brew shellenv)
 end
+
 # eza related config
 function ls
     eza --icons --group-directories-first $argv
@@ -24,3 +25,6 @@ set -g fish_key_bindings fish_default_key_bindings
 
 # set the greeting message to empty.
 set -g fish_greeting ""
+
+# Set local path
+fish_add_path $HOME/.local/bin
