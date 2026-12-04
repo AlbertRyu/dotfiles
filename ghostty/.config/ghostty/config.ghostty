@@ -1,7 +1,10 @@
 theme = Modus Operandi Tinted
 
-font-family = IBM Plex Mono
-font-family-italic = IBM Plex Mono Italic
+#font-family = IBM Plex Mono
+#font-family-italic = IBM Plex Mono Italic
+#font-size = 20
+
+font-family = Maple Mono NF CN
 font-size = 20
 
 # Default : Jetbrains Nerf Font Mono
