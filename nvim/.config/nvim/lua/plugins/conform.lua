@@ -4,7 +4,7 @@ return {
 		formatters_by_ft = {
 			lua = { "stylua" },
 			tex = { "tex-fmt" },
-			beancount = { "bean-format" },
+			beancount = { "bean-format", "trim_whitespace" },
 			python = { "ruff_format" },
 			markdown = { "rumdl" },
 			-- I have used mdformat (installed via uv tool) for a long time. I decided to give rumdl a try for it seems like offering a better performance and support for obsidian flavor.
