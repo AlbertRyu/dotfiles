@@ -35,7 +35,7 @@ local function groceries(store)
 	return genSnippets(trigger, trans)
 end
 
-local stores = { "Aldi", "Lidl", "Rewe", "Kaufland", "HIT", "Joybuy", "go-asia", "Rossmann" }
+local stores = { "Aldi", "Lidl", "Rewe", "Kaufland", "HIT", "Joybuy", "go-asia", "Rossmann", "Netto" }
 
 for _, store in ipairs(stores) do
 	table.insert(snippets, groceries(store))
